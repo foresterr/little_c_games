@@ -193,7 +193,7 @@ void init_game(void)
 
 void reset_game(void)
 {
-  piece_id = -1;
+  piece_id = EMPTY;
   piece_size = 0;
   piece_count = 0;
   line_count = 0;
