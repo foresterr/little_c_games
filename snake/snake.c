@@ -32,7 +32,7 @@ void setup_playspace(void)
 
 void set_direction(enum direction dir)
 {
-  if (dir != (cur_dir + 2) % 4 || cur_dir == UNSET) { /* snake suicide prevention measures */
+  if (dir != (cur_dir + 2) % 4 || cur_dir == UNSET) { /* snake suicide prevention measures :) */
     cur_dir = dir;
   }
 }
